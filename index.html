@@ -2,151 +2,346 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Shreejal Bist | Portfolio</title>
+  <script>document.documentElement.className += " js";</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Primary SEO -->
+  <title>Shreejal Bista | Cybersecurity &amp; Software Engineer – Kathmandu, Nepal</title>
+  <meta name="description" content="Shreejal Bista (SHREEJALBISTA) is a cybersecurity and software engineer from Kathmandu, Nepal, focused on SOC, Blue Team, detection engineering, GRC and full-stack development. Portfolio, projects and contact." />
+  <meta name="keywords" content="Shreejal Bista, SHREEJALBISTA, Shreejal Bist, Shrejal Bista, wakeawakee, cybersecurity Nepal, SOC analyst, detection engineering, Wazuh, Elastic SIEM, GRC, ISO 27001, full stack developer Kathmandu" />
+  <meta name="author" content="Shreejal Bista" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://shreejalbista.pages.dev/" />
+  <meta name="theme-color" content="#070b16" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/profile-480.jpg" />
 
+  <!-- Open Graph / social previews -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Shreejal Bista" />
+  <meta property="og:title" content="Shreejal Bista | Cybersecurity &amp; Software Engineer" />
+  <meta property="og:description" content="SOC, detection engineering, GRC and full-stack projects by Shreejal Bista, Kathmandu, Nepal." />
+  <meta property="og:url" content="https://shreejalbista.pages.dev/" />
+  <meta property="og:image" content="https://shreejalbista.pages.dev/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Shreejal Bista – Cybersecurity & Software Engineer" />
+  <meta property="profile:first_name" content="Shreejal" />
+  <meta property="profile:last_name" content="Bista" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shreejal Bista | Cybersecurity &amp; Software Engineer" />
+  <meta name="twitter:description" content="SOC, detection engineering, GRC and full-stack projects by Shreejal Bista." />
+  <meta name="twitter:image" content="https://shreejalbista.pages.dev/assets/og-image.jpg" />
+
+  <!-- Structured data: tells Google who this page is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://shreejalbista.pages.dev/#person",
+        "name": "Shreejal Bista",
+        "givenName": "Shreejal",
+        "familyName": "Bista",
+        "alternateName": ["SHREEJALBISTA", "Shreejal Bist", "Shrejal Bista", "wakeawakee"],
+        "url": "https://shreejalbista.pages.dev/",
+        "image": "https://shreejalbista.pages.dev/assets/profile-480.jpg",
+        "jobTitle": "Cybersecurity & Software Engineer",
+        "description": "Security-focused engineer working on SOC, Blue Team operations, detection engineering, GRC and AI security.",
+        "worksFor": { "@type": "Organization", "name": "Bichitras" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Advanced College of Engineering, IOE, Tribhuvan University" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressRegion": "Bagmati", "addressCountry": "NP" },
+        "nationality": "Nepali",
+        "knowsAbout": ["Cybersecurity", "Security Operations Center", "Detection Engineering", "SIEM", "Wazuh", "Elastic Stack", "MITRE ATT&CK", "ISO/IEC 27001", "GRC", "Python", "JavaScript", "React", "Node.js", "Blockchain", "Solidity"],
+        "sameAs": [
+          "https://www.linkedin.com/in/shreejalbista/",
+          "https://github.com/wakeawakee"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://shreejalbista.pages.dev/#website",
+        "url": "https://shreejalbista.pages.dev/",
+        "name": "Shreejal Bista",
+        "alternateName": "SHREEJALBISTA",
+        "about": { "@id": "https://shreejalbista.pages.dev/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://shreejalbista.pages.dev/#profile",
+        "url": "https://shreejalbista.pages.dev/",
+        "name": "Shreejal Bista – Portfolio",
+        "mainEntity": { "@id": "https://shreejalbista.pages.dev/#person" }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAVBAR -->
-<header class="navbar">
-  <h1></h1>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="navbar" id="top">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" aria-label="Shreejal Bista – home"><span class="brand-mark">&gt;_</span> shreejal<span class="accent">bista</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><i class="fas fa-bars"></i></button>
+    <nav id="site-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
 </header>
+
+<main id="main">
 
 <!-- HERO -->
 <section class="hero">
-  <img src="assets/profile.jpeg" alt="Shreejal Bist" class="hero-img">
-  <h2>Hi, I'm <span>Shreejal Bist</span></h2>
-  <p>Full Stack Developer | Cybersecurity | Blockchain</p>
+  <div class="container hero-inner">
+    <div class="hero-text reveal">
+      <p class="eyebrow mono"><span class="dot"></span> Cybersecurity · Kathmandu, Nepal</p>
+      <h1>Hi, I'm <span class="gradient">Shreejal Bista</span></h1>
+      <p class="hero-role">Cybersecurity &amp; Software Engineer</p>
+      <p class="hero-sub">I build detection pipelines, hunt threats with SIEM tooling, and ship full-stack apps — from Kathmandu, Nepal.</p>
+      <p class="typed mono" aria-hidden="true"><span class="prompt">$</span> <span id="typed"></span><span class="caret">|</span></p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-shield-halved"></i> View Projects</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fas fa-paper-plane"></i> Get in Touch</a>
+      </div>
+      <div class="hero-social">
+        <a href="https://www.linkedin.com/in/shreejalbista/" target="_blank" rel="noopener me" aria-label="Shreejal Bista on LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/wakeawakee" target="_blank" rel="noopener me" aria-label="Shreejal Bista on GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://discord.com/users/977937957816270929" target="_blank" rel="noopener" aria-label="Shreejal Bista on Discord"><i class="fab fa-discord"></i></a>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-ring">
+        <picture>
+          <source srcset="assets/profile.webp" type="image/webp" />
+          <img src="assets/profile-480.jpg" alt="Shreejal Bista, cybersecurity and software engineer from Kathmandu, Nepal" width="480" height="480" class="hero-img" fetchpriority="high" />
+        </picture>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ABOUT -->
 <section id="about">
-  <h2>About Me</h2>
-  <div class="about-container">
-    <p>
-      I’m currently pursuing a degree in engineering with a strong passion for software development, programming, and blockchain technology. I have hands-on experience with Python, JavaScript, C, and C++, which I use to build projects, solve complex problems, and create innovative solutions. I’m always eager to learn new technologies, expand my skillset, and collaborate on impactful projects that make a difference.
-          I love exploring blockchain applications and integrating them into real-world software solutions, combining my interests in development and cybersecurity. 
-          Feel free to connect — I’m always excited to collaborate and share ideas!
-    </p>
+  <div class="container">
+    <h2 class="section-title reveal"><span class="mono num">01.</span> About Me</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm <strong>Shreejal Bista</strong>, an engineering student at <strong>Advanced College of Engineering (IOE, Tribhuvan University)</strong> and a security-focused professional interested in <strong>SOC, Blue Team operations, Detection Engineering and AI Security</strong>.</p>
+        <p>I have hands-on experience with Wazuh, Elastic/ELK, MITRE ATT&amp;CK, Linux, Docker and Python, and I've built threat-detection labs, log-analysis pipelines, compliance automation and technical client solutions. Before security, I built full-stack and blockchain apps with Python, JavaScript, React, Node.js, C and C++ — and I still love shipping software.</p>
+        <p>Feel free to connect — I'm always excited to collaborate and share ideas!</p>
+      </div>
+      <ul class="stats reveal">
+        <li><span class="stat-num">2+</span><span class="stat-label">years at Bichitras</span></li>
+        <li><span class="stat-num">10+</span><span class="stat-label">public projects</span></li>
+        <li><span class="stat-num">SIEM</span><span class="stat-label">Wazuh · Elastic</span></li>
+        <li><span class="stat-num">GRC</span><span class="stat-label">ISO 27001 · SOC 2</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE & EDUCATION -->
+<section id="experience">
+  <div class="container">
+    <h2 class="section-title reveal"><span class="mono num">02.</span> Experience &amp; Education</h2>
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="t-date mono">Jan 2025 – Present</span>
+        <h3>Technical Operations &amp; Client Solutions</h3>
+        <p class="t-org">Bichitras · Kathmandu, Nepal</p>
+        <p>Technical operations, client-facing solutions and security-minded automation for production systems.</p>
+      </li>
+      <li class="reveal">
+        <span class="t-date mono">2022 – 2026</span>
+        <h3>Bachelor's Degree in Engineering</h3>
+        <p class="t-org">Advanced College of Engineering, IOE · Tribhuvan University</p>
+        <p>Coursework in programming, networks and systems; projects in blockchain, web platforms and security.</p>
+      </li>
+    </ol>
   </div>
 </section>
 
 <!-- SKILLS -->
 <section id="skills">
-  <h2>Skills</h2>
-
-  <div class="skills-grid">
-    <div class="skill-card"><i class="fab fa-html5"></i><p>HTML</p></div>
-    <div class="skill-card"><i class="fab fa-css3-alt"></i><p>CSS</p></div>
-    <div class="skill-card"><i class="fab fa-js"></i><p>JavaScript</p></div>
-    <div class="skill-card"><i class="fab fa-react"></i><p>React</p></div>
-    <div class="skill-card"><i class="fab fa-node-js"></i><p>Node.js</p></div>
-    <div class="skill-card"><i class="fab fa-python"></i><p>Python</p></div>
-    <div class="skill-card"><i class="fas fa-shield-halved"></i><p>Cybersecurity</p></div>
-    <div class="skill-card"><i class="fas fa-link"></i><p>Blockchain</p></div>
+  <div class="container">
+    <h2 class="section-title reveal"><span class="mono num">03.</span> Skills</h2>
+    <div class="skill-groups">
+      <div class="skill-group reveal">
+        <h3><i class="fas fa-shield-halved"></i> Security Operations</h3>
+        <ul class="chips">
+          <li>SOC / Blue Team</li><li>Detection Engineering</li><li>Wazuh</li><li>Elastic / ELK</li><li>KQL</li><li>MITRE ATT&amp;CK</li><li>Log Analysis</li><li>Threat Hunting</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="fas fa-clipboard-check"></i> GRC &amp; AI Security</h3>
+        <ul class="chips">
+          <li>ISO/IEC 27001:2022</li><li>SOC 2</li><li>Risk Assessment</li><li>Gap Analysis</li><li>Compliance Automation</li><li>LLM / RAG Security</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="fas fa-code"></i> Development</h3>
+        <ul class="chips">
+          <li><i class="fab fa-python"></i> Python</li><li><i class="fab fa-js"></i> JavaScript</li><li>TypeScript</li><li><i class="fab fa-react"></i> React</li><li><i class="fab fa-node-js"></i> Node.js</li><li><i class="fab fa-html5"></i> HTML</li><li><i class="fab fa-css3-alt"></i> CSS</li><li>C / C++</li><li>FastAPI</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="fas fa-server"></i> Infra &amp; Blockchain</h3>
+        <ul class="chips">
+          <li><i class="fab fa-linux"></i> Linux</li><li><i class="fab fa-docker"></i> Docker</li><li><i class="fab fa-git-alt"></i> Git</li><li>Firebase</li><li>MongoDB</li><li><i class="fab fa-ethereum"></i> Solidity</li><li>Blockchain</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- PROJECTS -->
 <section id="projects">
-  <h2>Projects</h2>
-
-  <div class="projects">
-    <div class="card">
-      <h3>Counterfeit Medical Detection Using Blockchain</h3>
-      <p>Blockchain-based system to detect fake medicines.</p>
-      <a href="https://github.com/wakeawakee/PharmaTrace" target="_blank" class="github-btn">
-        <i class="fab fa-github"></i> View Repo
-      </a>
+  <div class="container">
+    <h2 class="section-title reveal"><span class="mono num">04.</span> Projects</h2>
+    <div class="filters reveal" role="tablist" aria-label="Filter projects">
+      <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter" data-filter="security" role="tab" aria-selected="false">Security</button>
+      <button class="filter" data-filter="dev" role="tab" aria-selected="false">Development</button>
     </div>
 
-    <div class="card">
-      <h3>Hamro-Yatra</h3>
-      <p>Web-based ride sharing platform</p>
-      <a href="https://github.com/wakeawakee/Hamro-Yatra" target="_blank" class="github-btn">
-        <i class="fab fa-github"></i> View Repo
-      </a>
+    <div class="projects">
+      <article class="card reveal" data-cat="security">
+        <div class="card-top"><i class="fas fa-satellite-dish card-icon"></i><span class="tag">Security</span></div>
+        <h3>TraceSOC-AI</h3>
+        <p>Deterministic SIEM &amp; AI-assisted triage engine in Python: normalizes Linux, Windows and web logs, evaluates YAML rules mapped to MITRE ATT&amp;CK, stateful correlation and risk scoring with RAG.</p>
+        <ul class="stack mono"><li>Python</li><li>MITRE ATT&amp;CK</li><li>RAG</li></ul>
+        <a href="https://github.com/wakeawakee/TraceSOC-AI" target="_blank" rel="noopener" class="github-btn"><i class="fab fa-github"></i> View Repo</a>
+      </article>
+
+      <article class="card reveal" data-cat="security">
+        <div class="card-top"><i class="fas fa-magnifying-glass-chart card-icon"></i><span class="tag">Security</span></div>
+        <h3>Detection Engineering &amp; SIEM Attack Analysis</h3>
+        <p>Lab simulating SMB dictionary attacks with custom KQL rules, Detection-as-Code JSON exports and an Elastic SIEM telemetry pipeline.</p>
+        <ul class="stack mono"><li>Elastic</li><li>KQL</li><li>Detection-as-Code</li></ul>
+        <a href="https://github.com/wakeawakee/Detection-Engineering-And-SIEM-Attack-Analysis" target="_blank" rel="noopener" class="github-btn"><i class="fab fa-github"></i> View Repo</a>
+      </article>
+
+      <article class="card reveal" data-cat="security">
+        <div class="card-top"><i class="fas fa-tower-observation card-icon"></i><span class="tag">Security</span></div>
+        <h3>Wazuh SIEM Detection Lab</h3>
+        <p>Custom SIEM telemetry pipeline and detection engineering project built with Wazuh, Docker and OWASP Juice Shop.</p>
+        <ul class="stack mono"><li>Wazuh</li><li>Docker</li><li>Juice Shop</li></ul>
+        <a href="https://github.com/wakeawakee/wazuh-siem-detection-lab" target="_blank" rel="noopener" class="github-btn"><i class="fab fa-github"></i> View Repo</a>
+      </article>
+
+      <article class="card reveal" data-cat="security">
+        <div class="card-top"><i class="fas fa-user-lock card-icon"></i><span class="tag">Security</span></div>
+        <h3>ShieldVault</h3>
+        <p>Plugin that prevents secret environment data from being exposed in AI agent chats.</p>
+        <ul class="stack mono"><li>TypeScript</li><li>AI Security</li></ul>
+        <a href="https://github.com/wakeawakee/ShieldVault" target="_blank" rel="noopener" class="github-btn"><i class="fab fa-github"></i> View Repo</a>
+      </article>
+
+      <article class="card reveal" data-cat="security">
+        <div class="card-top"><i class="fas fa-clipboard-list card-icon"></i><span class="tag">GRC</span></div>
+        <h3>ISO 27001 GRC Readiness Assessment</h3>
+        <p>ISO/IEC 27001:2022 project covering readiness assessment, risk management, gap analysis, Statement of Applicability, internal audit and remediation planning.</p>
+        <ul class="stack mono"><li>ISO 27001</li><li>Risk</li><li>Audit</li></ul>
+        <a href="https://github.com/wakeawakee/iso27001-grc-readiness-assessment" target="_blank" rel="noopener" class="github-btn"><i class="fab fa-github"></i> View Repo</a>
+      </article>
+
+      <article class="card reveal" data-cat="dev">
+        <div class="card-top"><i class="fas fa-pills card-icon"></i><span class="tag">Blockchain</span></div>
+        <h3>PharmaTrace – Counterfeit Medicine Detection</h3>
+        <p>Decentralized supply-chain tracking dApp using Solidity smart contracts to keep data immutable and detect counterfeit medications.</p>
+        <ul class="stack mono"><li>Solidity</li><li>MERN</li></ul>
+        <a href="https://github.com/wakeawakee/PharmaTrace" target="_blank" rel="noopener" class="github-btn"><i class="fab fa-github"></i> View Repo</a>
+      </article>
+
+      <article class="card reveal" data-cat="dev">
+        <div class="card-top"><i class="fas fa-car-side card-icon"></i><span class="tag">Full-Stack</span></div>
+        <h3>Hamro-Yatra</h3>
+        <p>Full-stack ride-sharing platform on the MERN stack with secure authentication, route matching and booking for long-distance travel.</p>
+        <ul class="stack mono"><li>MongoDB</li><li>Express</li><li>React</li><li>Node</li></ul>
+        <a href="https://github.com/wakeawakee/Hamro-Yatra" target="_blank" rel="noopener" class="github-btn"><i class="fab fa-github"></i> View Repo</a>
+      </article>
+
+      <article class="card reveal" data-cat="dev">
+        <div class="card-top"><i class="fas fa-palette card-icon"></i><span class="tag">Web App</span></div>
+        <h3>Pixel Studio</h3>
+        <p>Pixel-art app built with React and Firebase, with email/password and Google sign-in.</p>
+        <ul class="stack mono"><li>React</li><li>Firebase</li></ul>
+        <a href="https://github.com/wakeawakee/Pixel-Studio" target="_blank" rel="noopener" class="github-btn"><i class="fab fa-github"></i> View Repo</a>
+      </article>
     </div>
 
-    <div class="card">
-      <h3>Pixel Studio</h3>
-      <p>An app built with React and Firebase.</p>
-      <a href="https://github.com/wakeawakee/Pixel-Studio" target="_blank" class="github-btn">
-        <i class="fab fa-github"></i> View Repo
-      </a>
-    </div>
+    <p class="more reveal"><a href="https://github.com/wakeawakee?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub <i class="fas fa-arrow-right"></i></a></p>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
-  <h2>Contact Me</h2>
-  <form 
-    action="https://api.web3forms.com/submit" 
-    method="POST" 
-    class="contact-form"
-  >
-    <!-- Web3Forms API key -->
-    <input type="hidden" name="access_key" value="c9f7f2f5-1799-4639-b2b8-06249289b214">
+  <div class="container contact-grid">
+    <div class="contact-intro reveal">
+      <h2 class="section-title"><span class="mono num">05.</span> Contact Me</h2>
+      <p>Have a role, project or security question? Send a message and it lands straight in my inbox.</p>
+      <ul class="contact-links">
+        <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/shreejalbista/" target="_blank" rel="noopener">linkedin.com/in/shreejalbista</a></li>
+        <li><i class="fab fa-github"></i> <a href="https://github.com/wakeawakee" target="_blank" rel="noopener">github.com/wakeawakee</a></li>
+        <li><i class="fas fa-location-dot"></i> Kathmandu, Nepal</li>
+      </ul>
+    </div>
 
-    <!-- Name input -->
-    <input 
-      type="text" 
-      name="name" 
-      placeholder="Your Name" 
-      required
-    >
+    <!-- Web3Forms contact form (same endpoint and key as before; works without JS too) -->
+    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form reveal">
+      <input type="hidden" name="access_key" value="c9f7f2f5-1799-4639-b2b8-06249289b214">
+      <input type="hidden" name="subject" value="New Contact Form Submission">
+      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
 
-    <!-- Email input -->
-    <input 
-      type="email" 
-      name="email" 
-      placeholder="Your Email" 
-      required
-    >
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" autocomplete="name" required>
 
-    <!-- Message textarea -->
-    <textarea 
-      name="message" 
-      placeholder="Your Message" 
-      rows="6" 
-      required
-    ></textarea>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" autocomplete="email" required>
 
-    <!-- Submit button -->
-    <button type="submit">Send Message</button>
-  </form>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Your Message" rows="6" required></textarea>
+
+      <button type="submit" id="submitBtn" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+    </form>
+  </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 <footer>
-  <p>Connect with me</p>
-  <div class="social-links">
-    <a href="https://www.linkedin.com/in/shreejal-bist-187a3a347/" target="_blank"><i class="fab fa-linkedin"></i></a>
-    <a href="https://github.com/wakeawakee?tab=repositories" target="_blank"><i class="fab fa-github"></i></a>
-    <a href="https://discord.com/users/977937957816270929" target="_blank"><i class="fab fa-discord"></i></a>
+  <div class="container footer-inner">
+    <p>Connect with me</p>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/shreejalbista/" target="_blank" rel="noopener me" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/wakeawakee?tab=repositories" target="_blank" rel="noopener me" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://discord.com/users/977937957816270929" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Shreejal Bista. All Rights Reserved.</p>
   </div>
-  <p>© All Rights Reserved</p>
 </footer>
 
+<button id="toTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<div id="toast" role="status" aria-live="polite"></div>
 
-<div id="toast"></div>
 <!-- SCRIPTS -->
-<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-<script src="scripts.js"></script>
-
+<script src="scripts.js" defer></script>
 </body>
 </html>

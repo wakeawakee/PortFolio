@@ -147,6 +147,8 @@
       submitBtn.textContent = "Sending...";
 
       var data = Object.fromEntries(new FormData(form));
+      // Phone is optional: don't send an empty field
+      if (!data.phone || !data.phone.trim()) delete data.phone;
 
       try {
         var response = await fetch("https://api.web3forms.com/submit", {

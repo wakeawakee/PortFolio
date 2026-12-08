@@ -2,7 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <script>document.documentElement.className += " js";</script>
+  <script>
+    (function () {
+      var d = document.documentElement, seen = false;
+      d.className += " js";
+      try { seen = sessionStorage.getItem("sb-intro") === "1"; } catch (e) {}
+      if (seen || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) d.className += " intro-skip";
+      else d.className += " intro-on";
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Primary SEO -->
@@ -51,6 +59,7 @@
         "description": "Security-focused engineer working on SOC, Blue Team operations, detection engineering, GRC and AI security.",
         "worksFor": { "@type": "Organization", "name": "Bichitras" },
         "alumniOf": { "@type": "CollegeOrUniversity", "name": "Advanced College of Engineering, IOE, Tribhuvan University" },
+        "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Bachelor's Degree in Computer Engineering" },
         "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressRegion": "Bagmati", "addressCountry": "NP" },
         "nationality": "Nepali",
         "knowsAbout": ["Cybersecurity", "Security Operations Center", "Detection Engineering", "SIEM", "Wazuh", "Elastic Stack", "MITRE ATT&CK", "ISO/IEC 27001", "GRC", "Python", "JavaScript", "React", "Node.js", "Blockchain", "Solidity"],
@@ -87,6 +96,26 @@
 </head>
 <body>
 
+<!-- INTRO ANIMATION (plays once per visit; click or press any key to skip) -->
+<div id="intro" aria-hidden="true">
+  <div class="intro-panel intro-top"></div>
+  <div class="intro-panel intro-bottom"></div>
+  <div class="intro-content">
+    <div class="intro-term mono">
+      <p class="il" style="--d:0s"><span class="ip">$</span> ssh visitor@shreejalbista.pages.dev</p>
+      <p class="il" style="--d:.35s"><span class="ok">[ OK ]</span> establishing secure session</p>
+      <p class="il" style="--d:.7s"><span class="ok">[ OK ]</span> verifying identity</p>
+      <p class="il" style="--d:1.05s"><span class="ok">[ OK ]</span> access granted</p>
+    </div>
+    <h2 class="intro-name" id="introName" data-text="SHREEJAL BISTA">SHREEJAL BISTA</h2>
+    <div class="intro-line"></div>
+    <p class="intro-role mono">Cybersecurity &amp; Software Engineer</p>
+    <p class="intro-skip-hint mono">click or press any key to skip</p>
+  </div>
+</div>
+
+<div id="progress" aria-hidden="true"></div>
+
 <a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAVBAR -->
@@ -108,6 +137,7 @@
 
 <!-- HERO -->
 <section class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
   <div class="container hero-inner">
     <div class="hero-text reveal">
       <p class="eyebrow mono"><span class="dot"></span> Cybersecurity · Kathmandu, Nepal</p>
@@ -142,7 +172,7 @@
     <h2 class="section-title reveal"><span class="mono num">01.</span> About Me</h2>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>I'm <strong>Shreejal Bista</strong>, an engineering student at <strong>Advanced College of Engineering (IOE, Tribhuvan University)</strong> and a security-focused professional interested in <strong>SOC, Blue Team operations, Detection Engineering and AI Security</strong>.</p>
+        <p>I'm <strong>Shreejal Bista</strong>, a Computer Engineering student at <strong>Advanced College of Engineering (IOE, Tribhuvan University)</strong> and a security-focused professional interested in <strong>SOC, Blue Team operations, Detection Engineering and AI Security</strong>.</p>
         <p>I have hands-on experience with Wazuh, Elastic/ELK, MITRE ATT&amp;CK, Linux, Docker and Python, and I've built threat-detection labs, log-analysis pipelines, compliance automation and technical client solutions. Before security, I built full-stack and blockchain apps with Python, JavaScript, React, Node.js, C and C++ — and I still love shipping software.</p>
         <p>Feel free to connect — I'm always excited to collaborate and share ideas!</p>
       </div>
@@ -169,7 +199,7 @@
       </li>
       <li class="reveal">
         <span class="t-date mono">2022 – 2026</span>
-        <h3>Bachelor's Degree in Engineering</h3>
+        <h3>Bachelor's Degree in Computer Engineering</h3>
         <p class="t-org">Advanced College of Engineering, IOE · Tribhuvan University</p>
         <p>Coursework in programming, networks and systems; projects in blockchain, web platforms and security.</p>
       </li>
